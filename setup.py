@@ -7,7 +7,7 @@ long_description = (this_directory / "README.md").read_text(encoding="utf-8")
 
 setup(
     name="nbp_rates",
-    version="1.8.20261218",
+    version="1.8.20261219",
     packages=find_packages(),
     include_package_data=True,
     install_requires=[],
